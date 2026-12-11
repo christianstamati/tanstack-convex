@@ -147,7 +147,7 @@ Run them from the repo root.
   prints their logs and the auth emails. On the local deployment, it also runs the Convex
   backend and its dashboard.
 
-- **`bun run convex:update:skills`** refreshes Convex's agent guidelines and skills in
+- **`bun run convex:update:skills`** refreshes Convex's agent notes and skills in
   `packages/backend`.
 
 ### Convex deployment
