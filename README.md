@@ -54,7 +54,7 @@ Or follow the steps below yourself.
 | ------------ | ----------------------------- | ---------------------------------- |
 | Git          | any recent                    | [git-scm.com](https://git-scm.com) |
 | Vite+ (`vp`) | global CLI                    | see below                          |
-| Node         | 24.22.3, from `.node-version` | installed by `vp`                  |
+| Node         | 24.24.0, from `.node-version` | installed by `vp`                  |
 | Bun          | 1.4.5, from `packageManager`  | installed by `vp`                  |
 
 Install the global `vp` CLI and let it manage Node and package managers when the installer
