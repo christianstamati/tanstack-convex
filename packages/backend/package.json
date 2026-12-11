@@ -20,13 +20,13 @@
     "@convex-dev/rate-limiter": "^0.4.3",
     "@convex-dev/resend": "^0.2.10",
     "@cs-stack/convex-errors": "^0.1.2",
-    "convex": "^1.51.0",
-    "convex-helpers": "^0.1.136"
+    "convex": "^1.51.2",
+    "convex-helpers": "^0.1.139"
   },
   "devDependencies": {
     "@edge-runtime/vm": "^5.0.0",
-    "@types/node": "^24",
-    "convex-test": "^0.0.73",
+    "@types/node": "^24.19.5",
+    "convex-test": "^0.0.76",
     "typescript": "^7.0.2",
     "vite-plus": "catalog:"
   }
