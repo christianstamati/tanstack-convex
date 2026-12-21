@@ -48,10 +48,10 @@ The web app builds with `@cloudflare/vite-plugin` 2.2.2 and deploys with the `cf
 stable releases. We moved off plugin 1.65.0 because it pinned a miniflare
 with undici 7.29.1, which has 4 high-severity advisories. The 2.0 miniflare uses 7.30.1.
 
-Deploying through `cf` works. We first deployed production by hand with
-`bunx cf deploy --prebuilt`, and a Workers Builds preview with
+Deploying through `cf` worked with the release candidates. We deployed production by hand
+with `bunx cf deploy --prebuilt`, and a Workers Builds preview with
 `bunx cf previews deploy --prebuilt` deployed a branch against its own Convex preview
-deployment. The catches are below.
+deployment. The template has no live deployment now. The catches are below.
 
 - **Connecting the repo fills in Cloudflare's defaults.** The dashboard sets `bun run build`,
   `npx wrangler deploy` (`npx wrangler preview` for previews) and root `/` on both the
@@ -70,10 +70,10 @@ deployment. The catches are below.
   it off the production branch; without it, `cf previews deploy --prebuilt` has no preview
   build to deploy.
 
-The move to the stable versions was checked by building, not by deploying. The build still
+The stable versions are checked by building only, since nothing is deployed. The build still
 writes `apps/web/.cloudflare/output/`, and `cf` 1.2.0 still sets `CLOUDFLARE_PREVIEW_BUILD` only
-when it runs the build itself, which `--prebuilt` skips. The first Workers Builds deploy and
-preview after this upgrade check the rest.
+when it runs the build itself, which `--prebuilt` skips. The other items haven't been checked
+against the stable versions; check them when you first deploy.
 
 ## Not built yet
 
