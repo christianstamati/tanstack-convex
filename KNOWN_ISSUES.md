@@ -43,9 +43,9 @@ remove the ones that are fixed.
 
 ## Limits of the Cloudflare plugin 2.0 and `cf`
 
-The web app builds with `@cloudflare/vite-plugin` 2.0.3 and deploys with the `cf` CLI
-1.1.0, both pinned exactly. Both left their release candidates (2.0.0-rc.3 and 1.0.0-rc.2) for
-these stable versions. We moved off plugin 1.65.0 because it pinned a miniflare
+The web app builds with `@cloudflare/vite-plugin` 2.2.2 and deploys with the `cf` CLI
+1.2.0, both pinned exactly. Both left their release candidates (2.0.0-rc.3 and 1.0.0-rc.2) for
+stable releases. We moved off plugin 1.65.0 because it pinned a miniflare
 with undici 7.29.1, which has 4 high-severity advisories. The 2.0 miniflare uses 7.30.1.
 
 Deploying through `cf` works. We first deployed production by hand with
@@ -71,7 +71,7 @@ deployment. The catches are below.
   build to deploy.
 
 The move to the stable versions was checked by building, not by deploying. The build still
-writes `apps/web/.cloudflare/output/`, and `cf` 1.1.0 still sets `CLOUDFLARE_PREVIEW_BUILD` only
+writes `apps/web/.cloudflare/output/`, and `cf` 1.2.0 still sets `CLOUDFLARE_PREVIEW_BUILD` only
 when it runs the build itself, which `--prebuilt` skips. The first Workers Builds deploy and
 preview after this upgrade check the rest.
 
